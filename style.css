@@ -1,0 +1,109 @@
+body {
+    background: linear-gradient(135deg, #a8dadc, #457b9d);
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 20px;
+    min-height: 100vh;
+}
+
+header h1 {
+    color: rgb(9, 9, 9);
+    text-align: center;
+    font-size: 2.5rem;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+}
+.main-layout {
+    display: flex;
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto 20px auto;
+}
+.card {
+    background: rgb(240, 230, 238);
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+.sidebar { flex: 1; }
+.display-area { flex: 2.5; }
+
+h2 { color: #2b2ef0; margin-top: 0; }
+
+label { display: block; font-weight: bold; margin: 10px 0 5px; }
+input, select, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-sizing: border-box;
+}
+.gradient-btn {
+    background: linear-gradient(to right, #5d5fef, #70a1ff);
+    color: rgb(248, 244, 244);
+    border: none;
+    padding: 12px;
+    width: 100%;
+    border-radius: 8px;
+    cursor: pointer;
+}
+.secondary {
+    width: auto;
+    flex: 1;
+}
+.action-buttons {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.gradient-btn:hover {
+    opacity: 0.9;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+}
+
+
+
+/* Event Cards */
+.event-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+.event-item {
+    background: #deebf7;
+    padding: 15px;
+    border-radius: 12px;
+    border-left: 8px solid #5d5fef;
+    position: relative;
+}
+.delete-btn {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: rgb(255, 77, 77);
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 25px;
+    height: 25px;
+    cursor: pointer;
+}
+.badge {
+    background: #5d5fef;
+    color: white;
+    padding: 2px 10px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+}
+/* Footer Demo */
+.footer-section {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.demo-box {
+    border: 1px solid black;
+    padding: 10px;
+    border-radius: 8px;
+}
